@@ -2,28 +2,29 @@
   "flakes": [
     {
       "from": {
-        "id": "flake-utils",
-        "type": "indirect"
-      },
-      "to": {
-        "lastModified": 1731533236,
-        "owner": "numtide",
-        "repo": "flake-utils",
-        "rev": "11707dc2f618dd54ca8739b309ec4fc024de578b",
-        "type": "github"
-      }
-    },
-    {
-      "from": {
         "id": "nixpkgs",
         "type": "indirect"
       },
       "to": {
         "__final": true,
-        "lastModified": 1792741752,
+        "lastModified": 1796453391,
         "owner": "NixOs",
         "repo": "nixpkgs",
-        "rev": "9560fc12b56d5a1d2136c50e804865d1358d14e8",
+        "rev": "0a1d4e95bfd20ffa3d6aa9fe10cf79eecbb71e70",
+        "type": "github"
+      }
+    },
+    {
+      "from": {
+        "id": "flake-utils",
+        "type": "indirect"
+      },
+      "to": {
+        "__final": true,
+        "lastModified": 1794427683,
+        "owner": "numtide",
+        "repo": "flake-utils",
+        "rev": "cd489559845d81f673a12885576016c65cbe9363",
         "type": "github"
       }
     }

@@ -5,7 +5,7 @@ To pin to the latest versions
 ## Nixpkgs
 
 ```
-nix registry pin --registry ${PWD}/flake-registry.json nixpkgs github:NixOs/nixpkgs/release-26.05
+nix registry pin --registry ${PWD}/flake-registry.json nixpkgs github:NixOs/nixpkgs/release-26.11
 ```
 
 ## flake-utils
